@@ -46,11 +46,6 @@ import { CLINIC_CONFIG } from '../../core/config/clinic.config';
                 ✉️ {{ i18n.t().devModalEmail }}
               </a>
             }
-            @if (dev.portfolioUrl) {
-              <a [href]="dev.portfolioUrl" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                🌐 GitHub · {{ i18n.pick(dev.name) }}
-              </a>
-            }
             @if (!whatsappHref() && !emailHref()) {
               <p class="dev-missing">{{ i18n.t().devContactMissing }}</p>
             }

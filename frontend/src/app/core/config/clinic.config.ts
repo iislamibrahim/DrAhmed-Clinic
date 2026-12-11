@@ -578,10 +578,9 @@ export const CLINIC_CONFIG: ClinicTemplateConfig = {
       en: 'Full-Stack Web Developer · Custom Clinic Platforms',
       ar: 'مطور مواقع وتطبيقات ويب · منصات متخصصة للعيادات',
     },
-    // Update with Islam's business WhatsApp number (digits with country code, e.g. "2010XXXXXXXX")
-    whatsappNumber: '',
-    // Update with Islam's business email address
+    // Business WhatsApp number (digits with country code)
+    whatsappNumber: '201004009375',
+    // Update with Islam's business email address if needed
     email: '',
-    portfolioUrl: 'https://github.com/iislamibrahim',
   },
 };
