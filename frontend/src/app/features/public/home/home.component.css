@@ -492,7 +492,7 @@
 .fl-col a { font-size: var(--text-sm); color: rgba(255,255,255,0.68); transition: var(--t-fast); cursor: pointer; }
 .fl-col a:hover { color: #fff; }
 
-.footer-bottom { padding: 1.25rem 0; }
+.footer-bottom { padding: 1.25rem 0 4.75rem; }
 .footer-bottom .container { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; }
 .footer-bottom span { font-size: var(--text-xs); color: rgba(255,255,255,0.44); }
 .dev-credit { color: rgba(255,255,255,0.58) !important; }
