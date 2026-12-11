@@ -8,6 +8,8 @@ frontend/src/environments/environment.prod.ts
 # === Backend ===
 backend/bin/
 backend/obj/
+backend/**/bin/
+backend/**/obj/
 backend/**/*.user
 backend/**/appsettings.Development.json
 backend/**/appsettings.Production.json
